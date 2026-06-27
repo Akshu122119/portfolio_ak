@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    {% load static %}
+
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+
+</head>
+
+
+<body>
+
+
+    <nav>
+
+        <a href="/">Home</a>
+        <a href="/about/">About</a>
+        <a href="/projects/">Projects</a>
+        <a href="/contact/">Contact</a>
+
+    </nav>
+
+
+
+    <div class="container">
+
+
+        <h1>My Projects</h1>
+
+
+
+        <div class="card">
+
+            <img src="{% static 'images/wordcounter.png' %}">
+
+            <h2>Word Counter</h2>
+
+            <p>
+                Django based application to count words and characters from text.
+            </p>
+
+        </div>
+
+
+
+        <div class="card">
+
+            <img src="{% static 'images/driving.png' %}">
+
+            <h2>AK Driving School Website</h2>
+
+            <p>
+                Website developed for driving school services.
+            </p>
+
+        </div>
+
+
+
+    </div>
+
+
+</body>
+
+</html>

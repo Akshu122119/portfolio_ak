@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+{% load static %}
+
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+
+    <title>AKSHAYA</title>
+
+</head>
+
+
+<body>
+
+
+    <nav>
+
+        <h2>PORTFOLIO</h2>
+
+        <div>
+            <a href="/">Home</a>
+            <a href="/about/">About</a>
+            <a href="/projects/">Projects</a>
+            <a href="/contact/">Contact</a>
+        </div>
+
+    </nav>
+
+
+
+    <section class="hero">
+
+
+        <div class="hero-text">
+
+
+            <h1>
+                Hi, I'm <span>Akshaya</span>
+            </h1>
+
+
+            <h2>Python Django Developer</h2>
+
+
+            <p>
+                MCA Graduate passionate about Web Development.
+                I build responsive websites and Django applications.
+            </p>
+
+
+
+            <div class="buttons">
+
+
+                <a class="btn" href="{% url 'projects' %}">
+                    View Projects
+                </a>
+
+
+
+                <a class="btn resume" href="{% static 'resume/AKSHAYA_RESUME.pdf' %}" download>
+
+                    Download Resume
+
+                </a>
+
+
+
+                <a class="btn linkedin" href="https://www.linkedin.com/in/mathersha-rowther-j/" target="_blank">
+
+                    LinkedIn
+
+                </a>
+
+
+            </div>
+
+
+        </div>
+
+
+
+        <div class="hero-image">
+
+
+            <img src="{% static 'images/akshaya.jpg' %}">
+
+
+        </div>
+
+
+
+    </section>
+
+
+
+    <section class="skills">
+
+
+        <h1>My Skills</h1>
+
+
+        <div class="skill-box">
+
+            <p>Python</p>
+            <p>Django</p>
+            <p>HTML</p>
+            <p>CSS</p>
+            <p>JavaScript</p>
+            <p>SQL</p>
+
+
+        </div>
+
+
+    </section>
+
+
+
+</body>
+
+</html>

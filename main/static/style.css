@@ -1,0 +1,265 @@
+body {
+
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f7fb;
+
+}
+
+
+/* Navbar */
+
+nav {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background: #111;
+
+}
+
+
+nav h2 {
+
+    color: white;
+    margin: 0;
+
+}
+
+
+nav a {
+
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 16px;
+
+}
+
+
+nav a:hover {
+
+    color: #00aaff;
+
+}
+
+
+
+/* Home Hero */
+
+
+.hero {
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 80px 50px;
+
+}
+
+
+.hero-text {
+
+    width: 60%;
+    min-width:500px;
+
+}
+
+
+.hero h1 {
+
+    font-size: 48px;
+    white-space:nowrap;
+
+}
+
+
+.hero span {
+
+    color: #007bff;
+
+}
+
+
+.hero h2 {
+
+    font-size: 30px;
+
+}
+
+
+.hero p {
+
+    font-size: 18px;
+    line-height: 1.6;
+
+}
+
+
+
+/* Profile Image */
+
+
+.hero-image img {
+
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid white;
+
+}
+
+
+
+/* Buttons */
+
+
+.buttons {
+
+    margin-top: 30px;
+
+}
+
+
+.btn {
+
+    display: inline-block;
+    padding: 12px 25px;
+    background: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    margin-right: 10px;
+
+}
+
+
+.btn:hover {
+
+    opacity: 0.8;
+
+}
+
+
+.resume {
+
+    background: green;
+
+}
+
+
+.linkedin {
+
+    background: #0a66c2;
+
+}
+
+
+
+/* Skills */
+
+
+.skills {
+
+    text-align: center;
+    padding: 40px;
+
+}
+
+
+.skill-box p {
+
+    display: inline-block;
+    background: white;
+    padding: 15px 25px;
+    margin: 10px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px #ddd;
+
+}
+
+
+
+/* Common Pages */
+
+
+.container {
+
+    padding: 50px;
+
+}
+
+
+
+/* Projects */
+
+
+.card {
+
+    background: white;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+
+}
+
+
+.card img {
+
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+
+}
+
+
+.card:hover {
+
+    transform: scale(1.03);
+    transition: 0.3s;
+
+}
+
+
+
+/* Mobile Responsive */
+
+
+@media(max-width:768px) {
+
+
+    nav {
+
+        padding: 20px;
+        flex-direction: column;
+
+    }
+
+
+    .hero {
+
+        flex-direction: column;
+        text-align: center;
+
+    }
+
+
+    .hero-text {
+
+        width: 100%;
+
+    }
+
+
+    .hero-image img {
+
+        margin-top: 30px;
+
+    }
+
+
+}
